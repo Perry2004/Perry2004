@@ -26,15 +26,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 27 November 2026 - To: 04 December 2026
+From: 28 November 2026 - To: 05 December 2026
 
-Total Time: 16 hrs 58 mins
+Total Time: 15 hrs 39 mins
 
-Python      6 hrs 8 mins          █████████░░░░░░░░░░░░░░░░   36.22 %
-Other       5 hrs 44 mins         ████████▒░░░░░░░░░░░░░░░░   33.79 %
-Markdown    4 hrs 2 mins          ██████░░░░░░░░░░░░░░░░░░░   23.77 %
-Gherkin     17 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.70 %
-PlantUML    12 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.19 %
+Other       5 hrs 29 mins         ████████▓░░░░░░░░░░░░░░░░   35.11 %
+Python      5 hrs 10 mins         ████████▒░░░░░░░░░░░░░░░░   33.04 %
+Markdown    4 hrs 2 mins          ██████▒░░░░░░░░░░░░░░░░░░   25.78 %
+Gherkin     17 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.84 %
+PlantUML    12 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.29 %
 ```
 
 <!--END_SECTION:waka-->
