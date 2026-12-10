@@ -26,15 +26,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 December 2026 - To: 08 December 2026
+From: 03 December 2026 - To: 10 December 2026
 
-Total Time: 28 hrs 54 mins
+Total Time: 24 hrs 54 mins
 
-Other        14 hrs 15 mins        ████████████▒░░░░░░░░░░░░   49.34 %
-Markdown     7 hrs 35 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.25 %
-Python       5 hrs 9 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.86 %
-JSON         56 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.28 %
-YAML         22 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.30 %
+Other        16 hrs 14 mins        ████████████████▒░░░░░░░░   65.18 %
+Markdown     5 hrs 37 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.60 %
+Python       1 hr 41 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.82 %
+JSON         57 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 %
+YAML         22 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.51 %
 ```
 
 <!--END_SECTION:waka-->
